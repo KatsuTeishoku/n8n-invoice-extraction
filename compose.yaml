@@ -1,0 +1,26 @@
+name: invoice8
+services:
+  model:
+    image: ollama/ollama@sha256:d7edb5650ebf7affccf385e66c64dd65c73bb4d49b8d56f9d1250f5873ffcc06
+    volumes:
+      - models:/root/.ollama
+    healthcheck:
+      test: ["CMD","ollama","list"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  worker:
+    container_name: invoice-worker
+    build: .
+    image: invoice-worker:1.0.0
+    volumes:
+      - ./data:/data
+    networks: [default, n8n]
+volumes:
+  models:
+    name: ${MODEL_VOLUME:-invoice8_models}
+networks:
+  n8n:
+    external: true
+    name: invoice8_bridge
+

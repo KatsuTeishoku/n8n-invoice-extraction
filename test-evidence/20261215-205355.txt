@@ -1,0 +1,23 @@
+Manila 20261215-205355
+tesseract 5.5.0
+ leptonica-1.84.1
+  libgif 5.2.2 : libjpeg 6b (libjpeg-turbo 2.1.5) : libpng 1.6.48 : libtiff 4.7.0 : zlib 1.3.1 : libwebp 1.5.0 : libopenjp2 2.5.3
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VNNI
+ Found AVX2
+ Found AVX
+ Found FMA
+ Found SSE4.1
+ Found OpenMP 201511
+ Found libarchive 3.7.4 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7
+ Found libcurl/8.14.1 OpenSSL/3.5.9 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10
+NAME          ID              SIZE      MODIFIED      
+qwen2.5:3b    357c53fb659c    1.9 GB    3 minutes ago
+3.5.8
+98.1 Accepted {'file': 'TEST2053550.png', 'archive': 'd5d84994a8a84b9b8cd99913672db46d.png', 'kind': 'invoice', 'vendor': 'Cedar Market', 'reference': 'TEST2053550', 'date': '2026-10-15', 'currency': 'PHP', 'subtotal': '100.00', 'tax': '12.00', 'total': '112.00', 'reason': '', 'sha256': '2f52cc4ecae52865d32af12693be960bfaaa405ca5dd0e42e93d782f1a3600e3', 'execution': '63', 'seconds': '65.28'}
+118.1 Accepted {'file': 'TEST2053551.pdf', 'archive': 'e551319c8f9d4a2d8cca607ff3629811.pdf', 'kind': 'receipt', 'vendor': 'Cedar Market', 'reference': 'TEST2053551', 'date': '2026-10-15', 'currency': 'PHP', 'subtotal': '100.00', 'tax': '12.00', 'total': '112.00', 'reason': '', 'sha256': '6648e1d905edfe7227e7b1395ad512c16538a7043351d26e60a9ed04d9dd77cf', 'execution': '66', 'seconds': '10.53'}
+140.1 Exceptions {'file': 'TEST2053552.png', 'archive': 'fd1fc6960ae84fb4aca40e5f4f16cdaf.png', 'kind': 'invoice', 'vendor': 'Cedar Market', 'reference': 'TEST2053552', 'date': '2026-10-15', 'currency': 'PHP', 'subtotal': '100.00', 'tax': '12.00', 'total': '129.00', 'reason': 'totals disagree', 'sha256': '1066e75f257c1b829682d4c95f475486baa1314b610956c538cef5cdd4979884', 'execution': '68', 'seconds': '6.76'}
+164.2 Exceptions {'file': 'TEST2053553.png', 'archive': '0cfdd1a4473748c1b05619e8ea540e8a.png', 'kind': 'invoice', 'vendor': 'Cedar Market', 'reference': 'TEST2053550', 'date': '2026-10-15', 'currency': 'PHP', 'subtotal': '100.00', 'tax': '12.00', 'total': '112.00', 'reason': 'duplicate', 'sha256': '2f52cc4ecae52865d32af12693be960bfaaa405ca5dd0e42e93d782f1a3600e3', 'execution': '69', 'seconds': '10.48'}
+174.2 Exceptions {'file': 'TEST2053554.png', 'archive': 'fec43ba697d34f1da7a28d9613c91e8f.png', 'kind': '', 'vendor': '', 'reference': '', 'date': '', 'currency': '', 'subtotal': '', 'tax': '', 'total': '', 'reason': 'UnidentifiedImageError', 'sha256': 'f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4', 'execution': '70', 'seconds': '0.14'}
+PASS 5 routes, 2 accepted, 3 exceptions, CSV and workbook; elapsed seconds 174.2
